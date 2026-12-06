@@ -1,0 +1,14 @@
+{
+  "file": "btn_action_9slice.png",
+  "warning": "Jacky rejects visible 9-slice seams/notches. Prefer prebaked btn_action_*.png OR Godot StyleBoxFlat (bg #FFF8E7, border #634033 width 3, corner_radius 50). If NinePatch must be used, patch margins must stay inside flat edge ONLY — better avoid.",
+  "preferred": "prebaked PNGs or StyleBoxFlat",
+  "width": 440,
+  "height": 100,
+  "corner_radius_px": 50,
+  "border_width_px": 3,
+  "colors": {
+    "bg": "#FFF8E7",
+    "border": "#634033",
+    "text": "#634033"
+  }
+}

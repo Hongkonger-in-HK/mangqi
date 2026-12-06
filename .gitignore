@@ -1,0 +1,18 @@
+# Godot 4
+.godot/
+*.translation
+
+# Exports / local scratch
+export.cfg
+*.tmp
+
+# Local runtime accounts / saves (not for git)
+Data/accounts.json
+Data/accounts_*.json
+mangqi_tournament.cfg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+*.swp

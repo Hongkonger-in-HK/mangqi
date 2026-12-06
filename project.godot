@@ -1,0 +1,32 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Mangqi Dark Chess"
+config/description="盲棋 (dark chess) desktop prototype — login/home + PvAI Easy/Mid/Hard/Hidden"
+run/main_scene="res://scenes/home_flow.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[gui]
+
+theme/custom="res://assets/themes/mangqi_ui.tres"
+theme/custom_font="res://assets/fonts/mangqi-ui-kai-subset.ttf"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"

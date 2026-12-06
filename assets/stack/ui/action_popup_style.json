@@ -1,0 +1,39 @@
+{
+  "name": "blind_chess_action_popup",
+  "revision": "2026-10-12 compact ~65% height; +翻棋; smooth border; eat 吃 （名）",
+  "buttons_vertical": [
+    "移動",
+    "吃 （{piece}）",
+    "取消",
+    "翻棋"
+  ],
+  "eat_label_format": "吃 （{name}）",
+  "eat_note": "全形括號（）、中間空格；不要中點「吃·車」",
+  "colors": {
+    "button_bg": "#FFF8E7",
+    "border": "#634033",
+    "text": "#634033"
+  },
+  "layout": {
+    "button_size_px": [
+      300,
+      68
+    ],
+    "prior_size_px": [
+      440,
+      100
+    ],
+    "scale_note": "~65% height vs prior; width scaled for compact popup",
+    "corner_radius_px": 34,
+    "border_width_px": 2,
+    "font_size_px": 28,
+    "gap_px": 12,
+    "stack": "vertical"
+  },
+  "integration": {
+    "prefer": "Prebaked PNGs or StyleBoxFlat — avoid NinePatch seams.",
+    "plate_for_runtime_text": "btn_action_plate.png",
+    "preview": "action_popup_preview.jpg",
+    "flip_button": "btn_action_flip.png"
+  }
+}

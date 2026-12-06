@@ -1,0 +1,21 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://b8mangqi0theme"]
+
+[ext_resource type="FontFile" uid="uid://bk8qo85rvlqod" path="res://assets/fonts/mangqi-ui-kai-subset.ttf" id="1_uifont"]
+
+[resource]
+default_font = ExtResource("1_uifont")
+default_font_size = 16
+Button/fonts/font = ExtResource("1_uifont")
+Label/fonts/font = ExtResource("1_uifont")
+LineEdit/fonts/font = ExtResource("1_uifont")
+OptionButton/fonts/font = ExtResource("1_uifont")
+PopupMenu/fonts/font = ExtResource("1_uifont")
+RichTextLabel/fonts/normal_font = ExtResource("1_uifont")
+RichTextLabel/fonts/bold_font = ExtResource("1_uifont")
+TextEdit/fonts/font = ExtResource("1_uifont")
+Tree/fonts/font = ExtResource("1_uifont")
+ItemList/fonts/font = ExtResource("1_uifont")
+TabBar/fonts/font = ExtResource("1_uifont")
+TabContainer/fonts/font = ExtResource("1_uifont")
+CheckBox/fonts/font = ExtResource("1_uifont")
+CheckButton/fonts/font = ExtResource("1_uifont")

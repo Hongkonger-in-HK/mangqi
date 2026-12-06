@@ -1,0 +1,255 @@
+{
+  "texture_width": 1396,
+  "texture_height": 1388,
+  "texture_size": 1396,
+  "source_jpeg": "Docs/art_drafts/jacky_stack_board_4x4_20261121/jacky_stack_board_4x4_20261121.jpg",
+  "source_jpeg_md5": "95b54c302da8a4712a8918ef1f379048",
+  "crop_origin_in_jpeg": [
+    678,
+    75
+  ],
+  "revision": "2026-11-21 Jacky 4x4 rounded top-down knockout; baked grid only, no code overlay",
+  "draw_programmatic_grid": false,
+  "files": {
+    "albedo_with_grid": "board_4x4_jacky_20261121.png",
+    "wood_only_no_grid_backup": "board_4x4_wood_only.png"
+  },
+  "play_rect_uv": {
+    "u0": 0.04585959885386819,
+    "v0": 0.04432276657060519,
+    "u1": 0.9530659025787965,
+    "v1": 0.9538832853025937
+  },
+  "horizontal_lines": [
+    {
+      "i": 0,
+      "px_y": 61.52,
+      "u0": 0.04585959885386819,
+      "v": 0.04432276657060519,
+      "u1": 0.9530659025787965,
+      "role": "outer"
+    },
+    {
+      "i": 1,
+      "px_y": 378.5,
+      "u0": 0.04585959885386819,
+      "v": 0.2726945244956772,
+      "u1": 0.9530659025787965,
+      "role": "inner"
+    },
+    {
+      "i": 2,
+      "px_y": 693.43,
+      "u0": 0.04585959885386819,
+      "v": 0.49958933717579246,
+      "u1": 0.9530659025787965,
+      "role": "inner"
+    },
+    {
+      "i": 3,
+      "px_y": 1007.5,
+      "u0": 0.04585959885386819,
+      "v": 0.725864553314121,
+      "u1": 0.9530659025787965,
+      "role": "inner"
+    },
+    {
+      "i": 4,
+      "px_y": 1323.99,
+      "u0": 0.04585959885386819,
+      "v": 0.9538832853025937,
+      "u1": 0.9530659025787965,
+      "role": "outer"
+    }
+  ],
+  "vertical_lines": [
+    {
+      "i": 0,
+      "px_x": 64.02,
+      "u": 0.04585959885386819,
+      "v0": 0.04432276657060519,
+      "v1": 0.9538832853025937,
+      "role": "outer"
+    },
+    {
+      "i": 1,
+      "px_x": 380.5,
+      "u": 0.2725644699140401,
+      "v0": 0.04432276657060519,
+      "v1": 0.9538832853025937,
+      "role": "inner"
+    },
+    {
+      "i": 2,
+      "px_x": 697.0,
+      "u": 0.4992836676217765,
+      "v0": 0.04432276657060519,
+      "v1": 0.9538832853025937,
+      "role": "inner"
+    },
+    {
+      "i": 3,
+      "px_x": 1013.5,
+      "u": 0.7260028653295129,
+      "v0": 0.04432276657060519,
+      "v1": 0.9538832853025937,
+      "role": "inner"
+    },
+    {
+      "i": 4,
+      "px_x": 1330.48,
+      "u": 0.9530659025787965,
+      "v0": 0.04432276657060519,
+      "v1": 0.9538832853025937,
+      "role": "outer"
+    }
+  ],
+  "cell_centers": [
+    {
+      "row": 0,
+      "col": 0,
+      "px": 222.26,
+      "py": 220.01,
+      "u": 0.15921203438395415,
+      "v": 0.1585086455331412,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "px": 538.75,
+      "py": 220.01,
+      "u": 0.3859240687679083,
+      "v": 0.1585086455331412,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "px": 855.25,
+      "py": 220.01,
+      "u": 0.6126432664756447,
+      "v": 0.1585086455331412,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "px": 1171.99,
+      "py": 220.01,
+      "u": 0.8395343839541547,
+      "v": 0.1585086455331412,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "px": 222.26,
+      "py": 535.96,
+      "u": 0.15921203438395415,
+      "v": 0.38614193083573484,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "px": 538.75,
+      "py": 535.96,
+      "u": 0.3859240687679083,
+      "v": 0.38614193083573484,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "px": 855.25,
+      "py": 535.96,
+      "u": 0.6126432664756447,
+      "v": 0.38614193083573484,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "px": 1171.99,
+      "py": 535.96,
+      "u": 0.8395343839541547,
+      "v": 0.38614193083573484,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "px": 222.26,
+      "py": 850.46,
+      "u": 0.15921203438395415,
+      "v": 0.6127269452449567,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "px": 538.75,
+      "py": 850.46,
+      "u": 0.3859240687679083,
+      "v": 0.6127269452449567,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "px": 855.25,
+      "py": 850.46,
+      "u": 0.6126432664756447,
+      "v": 0.6127269452449567,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "px": 1171.99,
+      "py": 850.46,
+      "u": 0.8395343839541547,
+      "v": 0.6127269452449567,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "px": 222.26,
+      "py": 1165.74,
+      "u": 0.15921203438395415,
+      "v": 0.8398739193083573,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "px": 538.75,
+      "py": 1165.74,
+      "u": 0.3859240687679083,
+      "v": 0.8398739193083573,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "px": 855.25,
+      "py": 1165.74,
+      "u": 0.6126432664756447,
+      "v": 0.8398739193083573,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "px": 1171.99,
+      "py": 1165.74,
+      "u": 0.8395343839541547,
+      "v": 0.8398739193083573,
+      "note": "stack base + entire stack share XZ; only raise Y"
+    }
+  ],
+  "placement_rule": "Bottom + stack: same cell center XZ; Y += height * index.",
+  "godot_hint": "Board size S on XZ maps full texture including rim+alpha: x=(u-0.5)*S, z=(v-0.5)*S. Do not overlay code grid."
+}
