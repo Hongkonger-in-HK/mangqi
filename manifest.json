@@ -1,0 +1,25 @@
+{
+  "name": "盲棋樂｜香港盲棋",
+  "short_name": "盲棋樂",
+  "description": "香港盲棋 — 經典盲棋、四人盲棋、立體盲棋、嵌棋",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0c0704",
+  "theme_color": "#140c07",
+  "icons": [
+    {
+      "src": "index.apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
