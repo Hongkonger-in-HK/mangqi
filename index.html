@@ -15,7 +15,7 @@
 	<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 	<link rel="apple-touch-icon" sizes="180x180" href="index.apple-touch-icon.png" />
 	<link rel="manifest" href="manifest.json" />
-	<link rel="preload" href="index.pck?cb=v20261231ai2" as="fetch" crossorigin="anonymous" />
+	<link rel="preload" href="index.pck?cb=v20261231intl1" as="fetch" crossorigin="anonymous" />
 	<style>
 		html, body, #canvas {
 			margin: 0;
@@ -127,7 +127,7 @@
 	</style>
 	<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<style>body{margin:0;background:#1a120c;color:#e8dcc8;font-family:sans-serif}#status,#status-progress{color:#e8dcc8}</style><script>(function(){var pckTag='v20261231ai2';var wasmUrl='index.wasm?v=godot43';var cacheName='mangqi-engine-v1';var canCache=!!(window.caches&&window.isSecureContext);function preloadWasm(){if(!document.head)return;var l=document.createElement('link');l.rel='preload';l.href=wasmUrl;l.as='fetch';l.crossOrigin='anonymous';document.head.appendChild(l);}if(canCache){var wk=new URL(wasmUrl,location.href).href;caches.open(cacheName).then(function(c){return c.match(wk);}).then(function(hit){if(!hit||!hit.ok)preloadWasm();}).catch(preloadWasm);}else{preloadWasm();}var f=window.fetch;if(!f)return;window.fetch=function(u,o){if(typeof u==='string'){if(/index\.wasm(\?|$)/.test(u)){if(canCache){var key=new URL(wasmUrl,location.href).href;return caches.open(cacheName).then(function(c){return c.match(key).then(function(hit){if(hit&&hit.ok&&hit.status===200)return hit;return f.call(window,wasmUrl,o).then(function(res){if(res&&res.ok&&res.status===200){try{c.put(key,res.clone()).catch(function(){});}catch(e){}}return res;});});}).catch(function(){return f.call(window,wasmUrl,o);});}return f.call(window,wasmUrl,o);}if(/index\.(pck|js)$/.test(u)){u+=(u.indexOf('?')>=0?'&':'?')+'cb='+pckTag;}}return f.call(window,u,o);};})();</script>
+<style>body{margin:0;background:#1a120c;color:#e8dcc8;font-family:sans-serif}#status,#status-progress{color:#e8dcc8}</style><script>(function(){var pckTag='v20261231intl1';var wasmUrl='index.wasm?v=godot43';var cacheName='mangqi-engine-v1';var canCache=!!(window.caches&&window.isSecureContext);function preloadWasm(){if(!document.head)return;var l=document.createElement('link');l.rel='preload';l.href=wasmUrl;l.as='fetch';l.crossOrigin='anonymous';document.head.appendChild(l);}if(canCache){var wk=new URL(wasmUrl,location.href).href;caches.open(cacheName).then(function(c){return c.match(wk);}).then(function(hit){if(!hit||!hit.ok)preloadWasm();}).catch(preloadWasm);}else{preloadWasm();}var f=window.fetch;if(!f)return;window.fetch=function(u,o){if(typeof u==='string'){if(/index\.wasm(\?|$)/.test(u)){if(canCache){var key=new URL(wasmUrl,location.href).href;return caches.open(cacheName).then(function(c){return c.match(key).then(function(hit){if(hit&&hit.ok&&hit.status===200)return hit;return f.call(window,wasmUrl,o).then(function(res){if(res&&res.ok&&res.status===200){try{c.put(key,res.clone()).catch(function(){});}catch(e){}}return res;});});}).catch(function(){return f.call(window,wasmUrl,o);});}return f.call(window,wasmUrl,o);}if(/index\.(pck|js)$/.test(u)){u+=(u.indexOf('?')>=0?'&':'?')+'cb='+pckTag;}}return f.call(window,u,o);};})();</script>
 </head>
 <body>
 	<canvas id="canvas">
@@ -150,9 +150,9 @@
 		</div>
 	</div>
 
-	<script src="index.js?cb=v20261231ai2"></script>
+	<script src="index.js?cb=v20261231intl1"></script>
 	<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":18027760,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20442928,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
